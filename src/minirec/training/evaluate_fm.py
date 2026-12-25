@@ -63,7 +63,7 @@ def load_fm_model(
     # Move the model to the target device.
     # Switch to evaluation mode.
     model.load_state_dict(checkpoint['model_state_dict'])
-    model.to(DEVICE)
+    model.to(device)
     model.eval()
 
     return model, checkpoint
@@ -89,17 +89,8 @@ def evaluate_first_order_only(
     # Reuse the existing evaluate() function.
     #
     # Do not create or retrain a new model.
-
-    #     @torch.no_grad()
-    # def evaluate(
-    #     model: nn.Module,
-    #     loader: DataLoader,
-    #     criterion: nn.Module,
-    #     device: torch.device,
-    # ) -> dict[str, float]:
-
     metrics = evaluate(model.linear, loader,  nn.BCEWithLogitsLoss(),
-            DEVICE)
+            device)
 
     return metrics
 
