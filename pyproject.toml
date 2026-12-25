@@ -12,6 +12,7 @@ dependencies = [
     "pandas>=2",
     "pyarrow>=14",
     "torch>=2.5",
+    "scikit-learn>=1.5",
 ]
 
 [tool.setuptools.packages.find]
