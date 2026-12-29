@@ -1,0 +1,43 @@
+# Git
+.git/
+.github/
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+**/*.egg-info/
+.pytest_cache/
+
+# Training data
+/data/
+/checkpoints/
+/experiments/
+
+# Exclude unrelated model bundles
+artifacts/*
+!artifacts/lr_v1/
+!artifacts/lr_v1/**
+
+# Development files
+.vscode/
+.idea/
+.DS_Store
+
+# Documentation
+docs/
+*.md
+
+# Secrets
+.env
+.env.*
+.aws/
+*.pem
+*.key
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
